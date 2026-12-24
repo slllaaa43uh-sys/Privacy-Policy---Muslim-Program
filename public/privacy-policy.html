@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — أنا مسلم | Privacy Policy — Ana Muslim</title>
+  <meta name="description" content="سياسة الخصوصية الرسمية لتطبيق أنا مسلم (Ana Muslim) للأندرويد — com.aistudio.anamuslim.quranqibla.mhaglm" />
+  <meta property="og:title" content="سياسة الخصوصية — أنا مسلم | Ana Muslim Privacy Policy" />
+  <meta property="og:description" content="Official Privacy Policy for Ana Muslim Android application (com.aistudio.anamuslim.quranqibla.mhaglm)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://snazzy-begonia-d53c30.netlify.app/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #ffffff;
+      --bg-surface: #f7faf8;
+      --bg-tint: #ecfdf5;
+      --ink-primary: #0f1e17;
+      --ink-secondary: #3b4f45;
+      --ink-muted: #5c7066;
+      --emerald-900: #064e3b;
+      --emerald-800: #065f46;
+      --emerald-700: #047857;
+      --emerald-100: #d1fae5;
+      --border-hairline: #dce7e1;
+      --border-strong: #c2d6cc;
+      --font-ar: 'Cairo', system-ui, -apple-system, sans-serif;
+      --font-en: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5.25rem;
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.75;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    html[lang="ar"] body {
+      font-family: var(--font-ar);
+    }
+
+    html[lang="en"] body {
+      font-family: var(--font-en);
+    }
+
+    /* Language visibility */
+    html[lang="ar"] [data-lang="en"] {
+      display: none !important;
+    }
+
+    html[lang="en"] [data-lang="ar"] {
+      display: none !important;
+    }
+
+    a {
+      color: var(--emerald-800);
+      text-decoration: none;
+      transition: color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    a:hover {
+      color: var(--emerald-900);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    code, .mono {
+      font-family: var(--font-mono);
+      font-size: 0.875em;
+      direction: ltr;
+      unicode-bidi: isolate;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      padding: 0.1rem 0.38rem;
+      border-radius: 4px;
+      color: var(--emerald-900);
+      word-break: break-word;
+    }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--emerald-700);
+      outline-offset: 2px;
+    }
+
+    /* Top Bar (3-zone contract) */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.875rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .brand-link {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-link:hover {
+      text-decoration: none;
+      color: var(--emerald-800);
+    }
+
+    .topbar-nav {
+      display: none;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .topbar-nav a {
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .topbar-nav a:hover {
+      color: var(--emerald-800);
+    }
+
+    @media (min-width: 900px) {
+      .topbar-nav {
+        display: flex;
+      }
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      min-height: 40px;
+      background-color: var(--emerald-800);
+      color: #ffffff;
+      border: 1px solid var(--emerald-800);
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .lang-btn:hover {
+      background-color: var(--emerald-900);
+    }
+
+    .lang-btn:active {
+      transform: scale(0.98);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 2px;
+      background-color: transparent;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--emerald-700);
+      transition: width 60ms linear;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 3.5rem 1.5rem 3rem;
+    }
+
+    .hero-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .hero-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-kicker {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--emerald-800);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink-primary);
+      text-wrap: balance;
+      max-width: 22ch;
+      margin-bottom: 1rem;
+    }
+
+    .hero-lead {
+      font-size: 1.0625rem;
+      color: var(--ink-secondary);
+      max-width: 65ch;
+      line-height: 1.75;
+    }
+
+    .hero-emblem {
+      display: none;
+      flex-shrink: 0;
+      color: var(--emerald-800);
+      opacity: 0.9;
+    }
+
+    @media (min-width: 768px) {
+      .hero-emblem {
+        display: block;
+      }
+    }
+
+    /* Institutional Metadata Ledger (Unboxed hairline grid, zero pills) */
+    .meta-ledger {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border-strong);
+      background-color: var(--bg-canvas);
+    }
+
+    @media (min-width: 640px) {
+      .meta-ledger {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .meta-ledger {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .meta-cell {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    @media (min-width: 640px) {
+      .meta-cell {
+        border-bottom: none;
+        border-inline-end: 1px solid var(--border-hairline);
+      }
+      .meta-cell:last-child {
+        border-inline-end: none;
+      }
+    }
+
+    .meta-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .meta-value {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      word-break: break-word;
+    }
+
+    .meta-value .mono {
+      background: transparent;
+      border: none;
+      padding: 0;
+      font-size: 0.85rem;
+      color: var(--ink-primary);
+    }
+
+    /* Main Layout */
+    .page-body {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 5rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    @media (min-width: 1024px) {
+      .page-body {
+        grid-template-columns: 260px 1fr;
+        align-items: start;
+        gap: 4rem;
+      }
+    }
+
+    /* Sidebar TOC */
+    .sidebar {
+      position: static;
+      border-bottom: 1px solid var(--border-hairline);
+      padding-bottom: 1.5rem;
+    }
+
+    @media (min-width: 1024px) {
+      .sidebar {
+        position: sticky;
+        top: 5.5rem;
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+    }
+
+    .toc-title {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 0.875rem;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 0.45rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .toc-link:hover {
+      background-color: var(--bg-surface);
+      color: var(--emerald-800);
+      text-decoration: none;
+    }
+
+    .toc-link.active {
+      background-color: var(--bg-tint);
+      color: var(--emerald-900);
+      font-weight: 600;
+    }
+
+    .sidebar-actions {
+      margin-top: 1.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.625rem;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      min-height: 40px;
+      padding: 0.5rem 0.875rem;
+      font-family: inherit;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      background-color: var(--bg-canvas);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--bg-surface);
+      border-color: var(--emerald-700);
+      color: var(--emerald-900);
+    }
+
+    /* Main Content Column */
+    .content-col {
+      max-width: 74ch;
+      min-width: 0;
+    }
+
+    .policy-section {
+      padding-bottom: 3rem;
+      margin-bottom: 3rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .policy-section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .section-head {
+      margin-bottom: 1.5rem;
+    }
+
+    .section-num {
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--emerald-700);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 0.35rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink-primary);
+    }
+
+    .section-intro {
+      color: var(--ink-secondary);
+      margin-bottom: 1.75rem;
+    }
+
+    /* Item List with hairline dividers (no cards-within-cards, no thick left borders) */
+    .clause-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .clause-item {
+      padding: 1.35rem 0;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .clause-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .clause-title {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .clause-body {
+      color: var(--ink-secondary);
+      font-size: 0.96875rem;
+      line-height: 1.8;
+    }
+
+    .clause-body p + p {
+      margin-top: 0.625rem;
+    }
+
+    .clause-bullets {
+      margin-top: 0.625rem;
+      padding-inline-start: 1.35rem;
+      color: var(--ink-secondary);
+      font-size: 0.95rem;
+    }
+
+    .clause-bullets li + li {
+      margin-top: 0.35rem;
+    }
+
+    /* Data Safety Summary Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 1.5rem;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      text-align: start;
+    }
+
+    th {
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-weight: 700;
+      padding: 0.875rem 1rem;
+      border-bottom: 1px solid var(--border-strong);
+      text-align: start;
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 0.875rem 1rem;
+      border-bottom: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Third-Party Directory Grid */
+    .provider-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .provider-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .provider-box {
+      padding: 1.25rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+    }
+
+    .provider-box-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .provider-box-desc {
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
+      margin-bottom: 0.75rem;
+    }
+
+    .provider-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      font-size: 0.875rem;
+      color: var(--ink-primary);
+    }
+
+    .provider-list li {
+      padding-top: 0.35rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .provider-list li:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    /* Contact / Deletion Action Box */
+    .contact-panel {
+      margin-top: 1.25rem;
+      padding: 1.5rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 40px;
+      padding: 0.5rem 1.125rem;
+      background-color: var(--emerald-800);
+      color: #ffffff;
+      border-radius: var(--radius-md);
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--emerald-800);
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--emerald-900);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 40px;
+      padding: 0.5rem 1.125rem;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--emerald-700);
+      color: var(--emerald-900);
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border-hairline);
+      background-color: var(--bg-surface);
+      padding: 2.25rem 1.5rem;
+      font-size: 0.875rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+
+    @media print {
+      .topbar, .sidebar-actions, .contact-actions, .no-print {
+        display: none !important;
+      }
+      .page-body {
+        display: block;
+        padding: 1rem 0;
+      }
+      .sidebar {
+        display: none;
+      }
+      .policy-section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar (3-zone contract) -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-link">
+        <span data-lang="ar">أنا مسلم</span>
+        <span data-lang="en">Ana Muslim</span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Privacy Policy Sections">
+        <a href="#data-collection">
+          <span data-lang="ar">البيانات المجموعة</span>
+          <span data-lang="en">Data Collected</span>
+        </a>
+        <a href="#permissions">
+          <span data-lang="ar">الأذونات</span>
+          <span data-lang="en">Permissions</span>
+        </a>
+        <a href="#third-parties">
+          <span data-lang="ar">الخدمات الخارجية</span>
+          <span data-lang="en">Third Parties</span>
+        </a>
+        <a href="#user-rights">
+          <span data-lang="ar">حقوقك</span>
+          <span data-lang="en">Your Rights</span>
+        </a>
+        <a href="#contact">
+          <span data-lang="ar">التواصل</span>
+          <span data-lang="en">Contact</span>
+        </a>
+      </nav>
+
+      <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+          <path d="M2 12h20"></path>
+        </svg>
+        <span data-lang="ar">English</span>
+        <span data-lang="en">العربية</span>
+      </button>
+    </div>
+    <div class="progress-track" aria-hidden="true">
+      <div id="reading-progress" class="progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Hero & Metadata Ledger -->
+  <section id="top" class="hero">
+    <div class="hero-inner">
+      <div class="hero-header">
+        <div>
+          <p class="hero-kicker">
+            <span data-lang="ar">الوثيقة الرسمية للخصوصية وأمان البيانات</span>
+            <span data-lang="en">Official Privacy &amp; Data Safety Document</span>
+          </p>
+          <h1 class="hero-title">
+            <span data-lang="ar">سياسة الخصوصية لتطبيق أنا مسلم</span>
+            <span data-lang="en">Privacy Policy for Ana Muslim</span>
+          </h1>
+          <p class="hero-lead">
+            <span data-lang="ar">نحترم خصوصيتك ونسعى إلى توفير تجربة إسلامية موثوقة وهادئة بأعلى درجات الشفافية. توضح هذه السياسة طبيعة البيانات التي يصل إليها التطبيق، وأسباب طلب الأذونات، وآلية حماية معلوماتك وحقوقك الكاملة وفق متطلبات متجر Google Play.</span>
+            <span data-lang="en">We respect your privacy and are committed to providing a trustworthy, tranquil Islamic experience with full transparency. This policy explains what data the app accesses, why permissions are requested, and how your information and rights are protected in accordance with Google Play Data Safety requirements.</span>
+          </p>
+        </div>
+
+        <!-- Calm Islamic 8-Point Geometric Emblem (Khatam) -->
+        <svg class="hero-emblem" width="96" height="96" viewBox="0 0 96 96" fill="none" aria-hidden="true">
+          <rect x="20" y="20" width="56" height="56" stroke="currentColor" stroke-width="1.25" />
+          <rect x="20" y="20" width="56" height="56" transform="rotate(45 48 48)" stroke="currentColor" stroke-width="1.25" />
+          <circle cx="48" cy="48" r="16" stroke="currentColor" stroke-width="1.25" />
+          <circle cx="48" cy="48" r="4" fill="currentColor" />
+        </svg>
+      </div>
+
+      <dl class="meta-ledger">
+        <div class="meta-cell">
+          <dt class="meta-label">
+            <span data-lang="ar">اسم التطبيق</span>
+            <span data-lang="en">Application Name</span>
+          </dt>
+          <dd class="meta-value">
+            <span data-lang="ar">أنا مسلم (Ana Muslim)</span>
+            <span data-lang="en">Ana Muslim (أنا مسلم)</span>
+          </dd>
+        </div>
+
+        <div class="meta-cell">
+          <dt class="meta-label">
+            <span data-lang="ar">معرّف الحزمة</span>
+            <span data-lang="en">Package Name</span>
+          </dt>
+          <dd class="meta-value">
+            <span class="mono">com.aistudio.anamuslim.quranqibla.mhaglm</span>
+          </dd>
+        </div>
+
+        <div class="meta-cell">
+          <dt class="meta-label">
+            <span data-lang="ar">تاريخ آخر تحديث</span>
+            <span data-lang="en">Last Updated</span>
+          </dt>
+          <dd class="meta-value" style="font-variant-numeric: tabular-nums;">
+            <span data-lang="ar">24 ديسمبر 2026</span>
+            <span data-lang="en">December 24, 2026</span>
+          </dd>
+        </div>
+
+        <div class="meta-cell">
+          <dt class="meta-label">
+            <span data-lang="ar">التواصل وحذف البيانات</span>
+            <span data-lang="en">Contact &amp; Data Deletion</span>
+          </dt>
+          <dd class="meta-value">
+            <a href="mailto:slllaaa43uh@gmail.com" class="mono">slllaaa43uh@gmail.com</a>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Main Reading Grid -->
+  <div class="page-body">
+    <aside class="sidebar no-print" aria-label="Table of contents">
+      <p class="toc-title">
+        <span data-lang="ar">فهرس المحتويات</span>
+        <span data-lang="en">Table of Contents</span>
+      </p>
+      <ul class="toc-list">
+        <li>
+          <a href="#data-collection" class="toc-link">
+            <span data-lang="ar">01. المعلومات والبيانات</span>
+            <span data-lang="en">01. Information &amp; Data</span>
+          </a>
+        </li>
+        <li>
+          <a href="#permissions" class="toc-link">
+            <span data-lang="ar">02. الأذونات الحساسة والخدمات</span>
+            <span data-lang="en">02. Sensitive Permissions</span>
+          </a>
+        </li>
+        <li>
+          <a href="#third-parties" class="toc-link">
+            <span data-lang="ar">03. مزودو الخدمات الخارجيون</span>
+            <span data-lang="en">03. Third-Party Services</span>
+          </a>
+        </li>
+        <li>
+          <a href="#user-rights" class="toc-link">
+            <span data-lang="ar">04. حقوقك وحذف البيانات</span>
+            <span data-lang="en">04. Rights &amp; Data Deletion</span>
+          </a>
+        </li>
+        <li>
+          <a href="#security-children" class="toc-link">
+            <span data-lang="ar">05. الأطفال والأمان والتعديلات</span>
+            <span data-lang="en">05. Children, Security &amp; Updates</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="toc-link">
+            <span data-lang="ar">06. معلومات التواصل الرسمية</span>
+            <span data-lang="en">06. Contact Information</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="sidebar-actions">
+        <button type="button" id="print-btn" class="btn-outline">
+          <span data-lang="ar">طباعة أو حفظ كـ PDF</span>
+          <span data-lang="en">Print or Save as PDF</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="content-col">
+      <!-- SECTION 01 -->
+      <section id="data-collection" class="policy-section">
+        <header class="section-head">
+          <span class="section-num">01</span>
+          <h2 class="section-title">
+            <span data-lang="ar">المعلومات والبيانات التي يجمعها التطبيق أو يصل إليها</span>
+            <span data-lang="en">Information and Data Collected or Accessed</span>
+          </h2>
+        </header>
+
+        <p class="section-intro">
+          <span data-lang="ar">يعتمد تطبيق «أنا مسلم» على مبدأ تقليل البيانات والاعتماد على المعالجة المحلية على جهازك قدر الإمكان. فيما يلي تفصيل واضح لكل فئة بيانات:</span>
+          <span data-lang="en">Ana Muslim is designed around data minimization and on-device processing wherever possible. Below is a clear breakdown of each data category:</span>
+        </p>
+
+        <div class="clause-list">
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.1 الموقع الجغرافي (التقريبي والدقيق)</span>
+              <span data-lang="en">1.1 Location Data (Approximate and Precise)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">يُستخدم الموقع الجغرافي لتحديد مدينتك، وحساب مواقيت الصلاة بدقة، وتحديد اتجاه القبلة الصحيح، وجلب حالة الطقس ومستوى الازدحام في المسجد الحرام (الحرم المكي). في حال تعذّر الحصول على إشارة GPS، قد يُستخدم عنوان بروتوكول الإنترنت (IP) بشكل تقريبي لتحديد المدينة أو الدولة فقط.</p>
+              <p data-lang="en">Location data is used to determine your city, calculate accurate prayer times, determine Qibla direction, and fetch weather and crowd status at Al-Masjid al-Haram. If GPS is unavailable, your IP address may be used approximately to determine your city or country only.</p>
+              <p data-lang="ar"><strong>التزام الخصوصية:</strong> لا يتم تتبع تحركات المستخدم في الخلفية لأغراض تسويقية، ولا يتم بيع بيانات الموقع لأي طرف ثالث.</p>
+              <p data-lang="en"><strong>Privacy Commitment:</strong> We do not track user movements in the background for marketing purposes, and we never sell location data to third parties.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.2 حساب المستخدم والمصادقة (اختياري عبر Google Sign-In / Firebase Auth)</span>
+              <span data-lang="en">1.2 User Account &amp; Authentication (Optional via Google Sign-In / Firebase Auth)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">تسجيل الدخول اختياري بالكامل ولا يُشترط لتصفح القرآن أو المواقيت أو القبلة أو الأذكار. يُستخدم تسجيل الدخول فقط عند رغبة المستخدم في المشاركة في التعليقات والتفاعلات على البث المباشر أو إرسال البلاغات. نستخدم معرّف المستخدم (UID) والاسم المختار الظاهر وصورة الملف الشخصي فقط، ولا يُعرض البريد الإلكتروني للعامة إطلاقاً.</p>
+              <p data-lang="en">Sign-in is completely optional and is not required to access the Quran, prayer times, Qibla, or Adhkar. Sign-in is only used when you choose to participate in live stream comments and reactions or submit reports. We use only your User ID (UID), chosen display name, and profile picture; your email address is never displayed publicly.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.3 صورة الملف الشخصي</span>
+              <span data-lang="en">1.3 Profile Picture</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">عند اختيار المستخدم صورة لحسابه عبر منتقي الصور الرسمي في نظام أندرويد (Android Photo Picker)، يقوم التطبيق بإزالة بيانات الموقع والوصف المضمّنة (EXIF وGPS) محلياً على جهازك قبل رفعها عبر خدمة استضافة الصور (ImgBB) لعرضها مع الحساب.</p>
+              <p data-lang="en">When you choose a profile picture through the official Android Photo Picker, the app strips embedded location and metadata tags (EXIF/GPS) locally on your device before uploading it via the ImgBB image hosting service to display with your account.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.4 الميكروفون والصوت (<code dir="ltr">RECORD_AUDIO</code>)</span>
+              <span data-lang="en">1.4 Microphone &amp; Audio (<code>RECORD_AUDIO</code>)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">يُطلب إذن الميكروفون ويُستخدم فقط عند تفعيل المستخدم طوعاً لميزة تتبع التلاوة، أو البحث الصوتي في القرآن الكريم، أو تعليم الصلاة والأذكار بالصوت. تتم معالجة التعرّف الصوتي محلياً بالكامل على جهازك عبر محرك <strong>Vosk</strong> دون إرسال صوتك أو تخزين أي تسجيلات صوتية دائمة لدى المطور.</p>
+              <p data-lang="en">Microphone permission is used only when you explicitly activate recitation tracking, Quran voice search, or voice-assisted prayer and Adhkar learning. Speech recognition is processed entirely locally on your device via the <strong>Vosk</strong> engine, without storing permanent audio recordings on developer servers.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.5 الذكاء الاصطناعي (<code dir="ltr">Firebase AI Logic</code>)</span>
+              <span data-lang="en">1.5 Artificial Intelligence (<code>Firebase AI Logic</code>)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">عند استخدام المساعد الذكي داخل التطبيق، تُرسل استفسارات المستخدم النصية بشكل مشفّر وآمن لمعالجتها وتوليد الردود الشرعية والإرشادية المناسبة، دون ربطها بملفات تعريف إعلانية أو استغلالها لأغراض تسويقية.</p>
+              <p data-lang="en">When using the in-app smart assistant, your text queries are securely transmitted for processing to generate appropriate Islamic and guidance responses, without linking them to advertising profiles or marketing trackers.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.6 التعليقات والبلاغات والتفاعلات</span>
+              <span data-lang="en">1.6 Comments, Reports &amp; Interactions</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">تُحفظ تعليقات البث المباشر والتفاعلات (إعجاب/عدم إعجاب) والبلاغات التي يرسلها المستخدم طوعاً في قاعدة بيانات Firebase Firestore. وتُحذف تعليقات البث المباشر دورياً بشكل تلقائي، كما تُستخدم سجلات التحميل أو التحذيرات فقط لمنع إساءة الاستخدام وحماية المجتمع.</p>
+              <p data-lang="en">Live stream comments, reactions (like/dislike), and reports voluntarily submitted by users are stored in Firebase Firestore. Live stream comments are automatically purged periodically, and upload/warning logs are used solely to prevent abuse and maintain community safety.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.7 بيانات الجلسة والأمان</span>
+              <span data-lang="en">1.7 Session &amp; Security Data</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">يرسل التطبيق معرّف جلسة عشوائياً غير مرتبط بالهوية الشخصية (Session ID) مع رقم إصدار التطبيق وحالة الاتصال لقياس الاستقرار التقني وحماية الخدمات من الاستخدام الآلي أو غير المصرح به عبر <strong>Firebase App Check</strong>.</p>
+              <p data-lang="en">The app transmits a random, non-personally identifiable Session ID along with the app version and connection state to measure stability and protect services against abuse via <strong>Firebase App Check</strong>.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.8 المشتريات والدعم الاختياري داخل التطبيق (<code dir="ltr">Google Play Billing</code>)</span>
+              <span data-lang="en">1.8 In-App Purchases &amp; Optional Support (<code>Google Play Billing</code>)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">تتم عمليات الدعم أو التبرع الاختياري داخل التطبيق بالكامل عبر نظام الفوترة الرسمي لمتجر Google Play. لا يطّلع التطبيق أو المطور مطلقاً على أي بيانات بنكية أو أرقام بطاقات دفع.</p>
+              <p data-lang="en">Optional in-app support or donations are processed entirely through Google Play's official billing system. Neither the app nor the developer ever accesses your banking details or payment card information.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">1.9 الإعلانات والمعرّف الإعلاني (<code dir="ltr">AD_ID</code>)</span>
+              <span data-lang="en">1.9 Advertising &amp; Advertising ID (<code>AD_ID</code>)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">التطبيق حالياً خالٍ من الإعلانات المزعجة، وتصريح إذن المعرّف الإعلاني (<code dir="ltr">com.google.android.gms.permission.AD_ID</code>) يُستخدم فقط للتوافق مع خدمات Google Play والأمان والإحصاءات الفنية، ولا نبيع أو نؤجر أي بيانات شخصية لأطراف ثالثة.</p>
+              <p data-lang="en">The app is currently free of intrusive advertisements. The Advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>) is declared solely for compatibility with Google Play Services, security, and technical diagnostics. We never sell personal data to third parties.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Quick Google Play Data Safety Summary Table -->
+        <div class="table-wrap" aria-label="Data Safety Summary">
+          <table>
+            <thead>
+              <tr>
+                <th>
+                  <span data-lang="ar">نوع البيانات</span>
+                  <span data-lang="en">Data Category</span>
+                </th>
+                <th>
+                  <span data-lang="ar">الغرض الأساسي</span>
+                  <span data-lang="en">Primary Purpose</span>
+                </th>
+                <th>
+                  <span data-lang="ar">المعالجة / المشاركة</span>
+                  <span data-lang="en">Processing / Sharing</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <span data-lang="ar">الموقع التقريبي والدقيق</span>
+                  <span data-lang="en">Approximate &amp; Precise Location</span>
+                </td>
+                <td>
+                  <span data-lang="ar">المواقيت، القبلة، طقس وازدحام الحرم</span>
+                  <span data-lang="en">Prayer times, Qibla, Haramain weather &amp; crowd</span>
+                </td>
+                <td>
+                  <span data-lang="ar">وقت الاستخدام فقط · لا يُباع ولا يُتبع بالخلفية</span>
+                  <span data-lang="en">In-use only · Never sold or background-tracked</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span data-lang="ar">الحساب (اختياري)</span>
+                  <span data-lang="en">Account Info (Optional)</span>
+                </td>
+                <td>
+                  <span data-lang="ar">التعليقات، التفاعلات، البلاغات</span>
+                  <span data-lang="en">Comments, reactions, reports</span>
+                </td>
+                <td>
+                  <span data-lang="ar">UID والاسم والصورة فقط · البريد مخفي</span>
+                  <span data-lang="en">UID, display name &amp; photo only · Email hidden</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span data-lang="ar">الصوت والميكروفون</span>
+                  <span data-lang="en">Voice &amp; Microphone</span>
+                </td>
+                <td>
+                  <span data-lang="ar">تتبع التلاوة والبحث الصوتي وتعليم الصلاة</span>
+                  <span data-lang="en">Recitation tracking, voice search &amp; learning</span>
+                </td>
+                <td>
+                  <span data-lang="ar">معالجة محلية عبر Vosk · دون حفظ دائم</span>
+                  <span data-lang="en">On-device via Vosk · No permanent storage</span>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <span data-lang="ar">الصور المختارة</span>
+                  <span data-lang="en">Selected Profile Photo</span>
+                </td>
+                <td>
+                  <span data-lang="ar">صورة الحساب الشخصي</span>
+                  <span data-lang="en">Profile avatar display</span>
+                </td>
+                <td>
+                  <span data-lang="ar">إزالة EXIF/GPS محلياً قبل الرفع لـ ImgBB</span>
+                  <span data-lang="en">EXIF/GPS stripped locally before ImgBB upload</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 02 -->
+      <section id="permissions" class="policy-section">
+        <header class="section-head">
+          <span class="section-num">02</span>
+          <h2 class="section-title">
+            <span data-lang="ar">الأذونات الحساسة والخدمات بالخلفية وأسباب استخدامها</span>
+            <span data-lang="en">Sensitive Permissions, Background Services &amp; Purposes</span>
+          </h2>
+        </header>
+
+        <p class="section-intro">
+          <span data-lang="ar">يطلب التطبيق أذونات نظام محددة لضمان عمل الوظائف الدينية والتنبيهات في أوقاتها الدقيقة دون انقطاع:</span>
+          <span data-lang="en">The app requests specific Android permissions solely to ensure religious features and time-critical prayer alerts operate reliably:</span>
+        </p>
+
+        <div class="clause-list">
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">2.1 الإشعارات والمنبهات الدقيقة والنوافذ المنبثقة وتشغيل الخلفية</span>
+              <span data-lang="en">2.1 Notifications, Exact Alarms, Overlays &amp; Background Playback</span>
+            </h3>
+            <div class="clause-body">
+              <p>
+                <code>POST_NOTIFICATIONS</code> · <code>SCHEDULE_EXACT_ALARM</code> · <code>USE_FULL_SCREEN_INTENT</code> · <code>SYSTEM_ALERT_WINDOW</code> · <code>WAKE_LOCK</code> · <code>RECEIVE_BOOT_COMPLETED</code> · <code>FOREGROUND_SERVICE</code>
+              </p>
+              <p data-lang="ar">تُستخدم هذه الأذونات مجتمعة للأغراض التالية فقط:</p>
+              <p data-lang="en">These permissions are used together exclusively for the following purposes:</p>
+              <ul class="clause-bullets">
+                <li data-lang="ar">تشغيل الأذان في وقته الدقيق، ومنبه صلاة الفجر، وتنبيهات ما قبل الصلاة والإقامة.</li>
+                <li data-lang="en">Playing the Adhan at exact prayer times, the Fajr alarm, and pre-prayer/Iqamah alerts.</li>
+                <li data-lang="ar">تنبيهات أذكار الصباح والمساء، وتذكير سورة الكهف يوم الجمعة، وتذكير الصلاة على النبي ﷺ.</li>
+                <li data-lang="en">Delivering morning and evening Adhkar reminders, Friday Surah Al-Kahf alerts, and Salawat reminders.</li>
+                <li data-lang="ar">بقاء عداد الصلاة التالي يعمل في الخلفية وإعادة جدولة المنبهات تلقائياً بعد إعادة تشغيل الهاتف.</li>
+                <li data-lang="en">Keeping the next-prayer countdown active in the background and rescheduling alarms automatically after device reboot.</li>
+                <li data-lang="ar">تشغيل تلاوات القرآن الكريم والإذاعات الإسلامية الصوتية في الخلفية بسلاسة.</li>
+                <li data-lang="en">Playing Holy Quran recitations and Islamic audio radio stations continuously in the background.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">2.2 تعيين الخلفية (<code dir="ltr">SET_WALLPAPER</code>)</span>
+              <span data-lang="en">2.2 Set Wallpaper (<code>SET_WALLPAPER</code>)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">يُستخدم هذا الإذن حصراً لتعيين خلفيات إسلامية على شاشة هاتفك بناءً على طلبك المباشر واختيارك اليدوي فقط.</p>
+              <p data-lang="en">This permission is used exclusively to set Islamic wallpapers on your phone screen upon your direct manual request.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">2.3 التخزين المحلي (<code dir="ltr">Local Storage / Room &amp; DataStore</code>)</span>
+              <span data-lang="en">2.3 Local Storage (<code>Room &amp; DataStore</code>)</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">تُحفظ علامات التلاوة، والمفضلة، والسور والتفاسير وملفات الأذان الصوتية المحمّلة، وإعدادات المواقيت، والمنبهات، وعداد التسبيح محلياً على جهاز المستخدم فقط دون رفعها إلى خوادم خارجية.</p>
+              <p data-lang="en">Quran bookmarks, favorites, downloaded Surahs, Tafsirs, Adhan audio files, prayer settings, alarms, and your Tasbih counter are stored locally on your device only and are not uploaded to external servers.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 03 -->
+      <section id="third-parties" class="policy-section">
+        <header class="section-head">
+          <span class="section-num">03</span>
+          <h2 class="section-title">
+            <span data-lang="ar">مزودو الخدمات الخارجيون</span>
+            <span data-lang="en">Third-Party Service Providers</span>
+          </h2>
+        </header>
+
+        <p class="section-intro">
+          <span data-lang="ar">لتقديم مواقيت الصلاة الدقيقة، والمحتوى الصوتي والمرئي، وخدمات المصادقة والأمان، يتصل التطبيق بالخدمات الموثوقة التالية وفق سياسات الخصوصية الخاصة بكل منها:</span>
+          <span data-lang="en">To provide accurate prayer times, Islamic audio/visual content, authentication, and security, the app integrates with the following trusted services under their respective privacy policies:</span>
+        </p>
+
+        <div class="provider-grid">
+          <div class="provider-box">
+            <h3 class="provider-box-title">
+              <span data-lang="ar">خدمات Google و Firebase</span>
+              <span data-lang="en">Google &amp; Firebase Services</span>
+            </h3>
+            <p class="provider-box-desc">
+              <span data-lang="ar">المصادقة الاختيارية، قاعدة البيانات، الحماية، المساعد الذكي، والدعم داخل التطبيق:</span>
+              <span data-lang="en">Optional authentication, database, app integrity, smart assistant, and in-app billing:</span>
+            </p>
+            <ul class="provider-list">
+              <li>Google Firebase Authentication</li>
+              <li>Google Cloud Firestore</li>
+              <li>Firebase App Check</li>
+              <li>Firebase AI Logic</li>
+              <li>Google Play Services &amp; Google Play Billing</li>
+            </ul>
+          </div>
+
+          <div class="provider-box">
+            <h3 class="provider-box-title">
+              <span data-lang="ar">المواقيت والطقس والخرائط والوسائط</span>
+              <span data-lang="en">Prayer Times, Weather, Maps &amp; Media</span>
+            </h3>
+            <p class="provider-box-desc">
+              <span data-lang="ar">واجهات موثوقة لحساب المواقيت وتحديد المواقع والتلاوات والبث المباشر والصور:</span>
+              <span data-lang="en">Trusted APIs for prayer calculation, geocoding, Quran recitations, live streams, and media:</span>
+            </p>
+            <ul class="provider-list">
+              <li>Aladhan API · UmmahAPI · Pray.zone</li>
+              <li>OpenStreetMap (Nominatim) · Open-Meteo · ipwho.is</li>
+              <li>MP3Quran · EveryAyah</li>
+              <li>Pexels · Pixabay · ImgBB</li>
+              <li>YouTube / Haramain Live Streams</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 04 -->
+      <section id="user-rights" class="policy-section">
+        <header class="section-head">
+          <span class="section-num">04</span>
+          <h2 class="section-title">
+            <span data-lang="ar">حقوق المستخدم وحذف البيانات</span>
+            <span data-lang="en">User Rights &amp; Data Deletion</span>
+          </h2>
+        </header>
+
+        <div class="clause-list">
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">4.1 تعديل الحساب أو حذفه</span>
+              <span data-lang="en">4.1 Account Modification &amp; Deletion</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">يحق لك في أي وقت تعديل اسمك الظاهر، أو تسجيل الخروج، أو حذف حسابك وجميع البيانات المرتبطة به مباشرة من داخل إعدادات التطبيق، أو عبر مراسلتنا على البريد الإلكتروني: <code dir="ltr">slllaaa43uh@gmail.com</code>. تتم معالجة جميع طلبات الحذف والرد عليها خلال مدة زمنية معقولة تتراوح بين 7 إلى 30 يوماً بحد أقصى.</p>
+              <p data-lang="en">You have the right at any time to edit your display name, sign out, or permanently delete your account and all associated data directly from within the app settings, or by emailing us at <code>slllaaa43uh@gmail.com</code>. All deletion requests are processed within a reasonable timeframe of 7 to 30 days.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">4.2 إدارة أذونات الجهاز</span>
+              <span data-lang="en">4.2 Managing Device Permissions</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">يمكنك التحكم في أذونات الموقع الجغرافي أو الميكروفون أو الإشعارات أو المنبهات وإلغاؤها في أي وقت من خلال إعدادات نظام الأندرويد على جهازك، مع ملاحظة أن تعطيل بعض الأذونات قد يحدّ من عمل الميزات المرتبطة بها مثل حساب المواقيت التلقائي أو البحث الصوتي.</p>
+              <p data-lang="en">You may modify or revoke Location, Microphone, Notification, or Alarm permissions at any time via your Android device settings. Please note that revoking certain permissions may limit related functionality such as automatic prayer time calculation or voice search.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 05 -->
+      <section id="security-children" class="policy-section">
+        <header class="section-head">
+          <span class="section-num">05</span>
+          <h2 class="section-title">
+            <span data-lang="ar">خصوصية الأطفال، أمان البيانات، والتعديلات</span>
+            <span data-lang="en">Children's Privacy, Data Security &amp; Policy Updates</span>
+          </h2>
+        </header>
+
+        <div class="clause-list">
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">5.1 خصوصية الأطفال</span>
+              <span data-lang="en">5.1 Children's Privacy</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">تطبيق «أنا مسلم» مناسب لجميع الأعمار من حيث المحتوى الديني، ولا يجمع عمداً أي بيانات شخصية من الأطفال دون سن 13 عاماً (أو السن القانوني المعمول به في بلدك). إذا علم أحد الوالدين أو الأوصياء أن طفلاً قد قدّم بيانات شخصية عبر ميزة التعليقات، يُرجى التواصل معنا عبر البريد الإلكتروني لحذفها فوراً.</p>
+              <p data-lang="en">Ana Muslim provides family-friendly Islamic content and does not knowingly collect personal information from children under 13 (or the applicable legal age in your jurisdiction). If a parent or guardian believes a child has provided personal data through optional account features, please contact us to have it promptly removed.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">5.2 أمان البيانات والتشفير</span>
+              <span data-lang="en">5.2 Data Security &amp; Encryption</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">تُشفّر جميع الاتصالات الشبكية بين التطبيق وخدمات Firebase ومزودي البيانات الخارجيين أثناء النقل باستخدام بروتوكول <strong>HTTPS / TLS</strong>. كما نطبق إجراءات حماية إضافية مثل إزالة بيانات الموقع (EXIF/GPS) من الصور محلياً، ومعالجة الصوت محلياً عبر Vosk، والتحقق من سلامة التطبيق عبر Firebase App Check.</p>
+              <p data-lang="en">All network communications between the app, Firebase, and external API providers are encrypted in transit using <strong>HTTPS / TLS</strong>. Additional safeguards include local EXIF/GPS stripping on profile photos, on-device audio processing via Vosk, and integrity protection via Firebase App Check.</p>
+            </div>
+          </article>
+
+          <article class="clause-item">
+            <h3 class="clause-title">
+              <span data-lang="ar">5.3 التعديلات على سياسة الخصوصية</span>
+              <span data-lang="en">5.3 Changes to This Privacy Policy</span>
+            </h3>
+            <div class="clause-body">
+              <p data-lang="ar">قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر لتعكس التحسينات البرمجية أو المتطلبات التنظيمية في متجر Google Play. سيتم نشر أي تحديث مباشرة على هذه الصفحة الرسمية (<code dir="ltr">https://snazzy-begonia-d53c30.netlify.app/</code>) مع تحديث «تاريخ آخر تحديث» في أعلى الوثيقة.</p>
+              <p data-lang="en">We may update this Privacy Policy from time to time to reflect app improvements or Google Play regulatory updates. Any revisions will be published directly on this official page (<code>https://snazzy-begonia-d53c30.netlify.app/</code>) with an updated "Last Updated" date at the top.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 06 -->
+      <section id="contact" class="policy-section">
+        <header class="section-head">
+          <span class="section-num">06</span>
+          <h2 class="section-title">
+            <span data-lang="ar">معلومات التواصل الرسمية</span>
+            <span data-lang="en">Official Contact Information</span>
+          </h2>
+        </header>
+
+        <p class="section-intro">
+          <span data-lang="ar">إذا كانت لديك أي استفسارات حول سياسة الخصوصية أو ترغب في تقديم طلب لحذف بيانات حسابك، يسعدنا تواصلك معنا عبر البريد الرسمي المعتمد:</span>
+          <span data-lang="en">If you have any questions about this Privacy Policy or wish to submit a data deletion request, please contact us through our official support email:</span>
+        </p>
+
+        <div class="contact-panel">
+          <div>
+            <p class="meta-label">
+              <span data-lang="ar">البريد الإلكتروني الرسمي للمطور</span>
+              <span data-lang="en">Official Developer Support Email</span>
+            </p>
+            <p style="font-size: 1.05rem; font-weight: 700;">
+              <span class="mono" style="background: transparent; border: none; padding: 0;">slllaaa43uh@gmail.com</span>
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:slllaaa43uh@gmail.com?subject=Ana%20Muslim%20Privacy%20%2F%20Data%20Deletion%20Request" class="btn-primary">
+              <span data-lang="ar">إرسال رسالة بريد</span>
+              <span data-lang="en">Send Email</span>
+            </a>
+            <button type="button" id="copy-email-btn" class="btn-secondary">
+              <span id="copy-label-ar" data-lang="ar">نسخ البريد</span>
+              <span id="copy-label-en" data-lang="en">Copy Email</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>
+        <span data-lang="ar">© 2026 تطبيق أنا مسلم (Ana Muslim) · جميع الحقوق محفوظة</span>
+        <span data-lang="en">© 2026 Ana Muslim Application · All Rights Reserved</span>
+      </p>
+      <p>
+        <a href="https://snazzy-begonia-d53c30.netlify.app/" target="_blank" rel="noopener noreferrer" class="mono">https://snazzy-begonia-d53c30.netlify.app/</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'ana_muslim_privacy_lang';
+      var htmlEl = document.documentElement;
+      var langBtn = document.getElementById('lang-toggle');
+      var progressEl = document.getElementById('reading-progress');
+      var printBtn = document.getElementById('print-btn');
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyAr = document.getElementById('copy-label-ar');
+      var copyEn = document.getElementById('copy-label-en');
+      var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.toc-link'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('.policy-section'));
+
+      function setLanguage(lang) {
+        var isEn = lang === 'en';
+        htmlEl.setAttribute('lang', isEn ? 'en' : 'ar');
+        htmlEl.setAttribute('dir', isEn ? 'ltr' : 'rtl');
+        document.title = isEn
+          ? 'Privacy Policy — Ana Muslim | سياسة الخصوصية — أنا مسلم'
+          : 'سياسة الخصوصية — أنا مسلم | Privacy Policy — Ana Muslim';
+        try {
+          localStorage.setItem(STORAGE_KEY, isEn ? 'en' : 'ar');
+        } catch (e) {}
+      }
+
+      // Initialize language from URL query (?lang=en) or localStorage, default Arabic
+      var initialLang = 'ar';
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = params.get('lang');
+        var savedLang = localStorage.getItem(STORAGE_KEY);
+        if (urlLang === 'en' || urlLang === 'ar') {
+          initialLang = urlLang;
+        } else if (savedLang === 'en' || savedLang === 'ar') {
+          initialLang = savedLang;
+        }
+      } catch (e) {}
+      setLanguage(initialLang);
+
+      if (langBtn) {
+        langBtn.addEventListener('click', function () {
+          var current = htmlEl.getAttribute('lang') === 'en' ? 'en' : 'ar';
+          setLanguage(current === 'ar' ? 'en' : 'ar');
+        });
+      }
+
+      if (printBtn) {
+        printBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          var email = 'slllaaa43uh@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(showCopied, showCopied);
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = email;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            showCopied();
+          }
+        });
+      }
+
+      function showCopied() {
+        if (copyAr) copyAr.textContent = 'تم النسخ';
+        if (copyEn) copyEn.textContent = 'Copied';
+        setTimeout(function () {
+          if (copyAr) copyAr.textContent = 'نسخ البريد';
+          if (copyEn) copyEn.textContent = 'Copy Email';
+        }, 2000);
+      }
+
+      function updateScrollState() {
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        if (progressEl && docHeight > 0) {
+          var pct = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
+          progressEl.style.width = pct + '%';
+        }
+
+        var activeId = sections[0] ? sections[0].id : '';
+        for (var i = 0; i < sections.length; i++) {
+          var rect = sections[i].getBoundingClientRect();
+          if (rect.top <= 140) {
+            activeId = sections[i].id;
+          }
+        }
+        tocLinks.forEach(function (link) {
+          var href = link.getAttribute('href');
+          if (href === '#' + activeId) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+      }
+
+      window.addEventListener('scroll', updateScrollState, { passive: true });
+      updateScrollState();
+    })();
+  </script>
+</body>
+</html>
